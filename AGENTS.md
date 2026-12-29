@@ -1,4 +1,4 @@
-# Starter setup · preview 0.2
+# Starter setup · preview 0.3
 
 This is a reusable kit. Never collect personal answers here, edit blank
 files during onboarding or scan other folders. Ask whether the person
