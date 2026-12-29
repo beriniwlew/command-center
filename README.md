@@ -34,10 +34,14 @@ download. Never upload your working folder to a repository or support issue.
 
 ## What to expect
 
-A project card records the last update, who decides, one next action,
-the evidence date and when to check again. A check-in is not a deadline.
-If an update is overdue, ask for fresh information. Work in the original
-project when you are ready to act. There is no background sync, automatic
+A project card records its state, dated evidence, decisions and any next
+action. Choose **Active** or **Waiting** for work that needs a check-back
+date. **Paused** makes that date optional. **Completed** ends routine
+follow-ups. **Archived** keeps the history out of daily briefings. A clear
+workload is a valid answer. [How to choose a state](blank/README.md#which-state-fits)
+
+A check-in is not a deadline. If an update is overdue, confirm what changed.
+Work in the original project when you are ready to act. There is no background sync, automatic
 monitoring, account connection or email service.
 
 - “What decisions are mine?”
@@ -46,6 +50,16 @@ monitoring, account connection or email service.
 
 [Try a fictional PictureFrame Studio handoff](examples/studio.md) ·
 [Suggest an improvement](IMPROVING.md) · [Get help](SUPPORT.md)
+
+## Already using the first preview?
+
+Existing folders stay as they are. Extract the new ZIP separately and try
+it with an invented card. To upgrade an existing folder, first make a
+private backup outside Git. Compare the old and new AGENTS.md, CARD.md
+and README.md. Apply only the changes you want, preserving local edits.
+Keep your own STATUS.md, PREFERENCES.md and cards. Never extract over
+a working copy. Start a fresh session and confirm the state of any
+ambiguous card. Restore your saved guides if necessary.
 
 ## For contributors
 

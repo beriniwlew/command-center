@@ -21,3 +21,10 @@ Begin with “Read and follow AGENTS.md in this folder first. This is my persona
 4. Reopen the third copy in a fresh session. Repeat with May 12.
 
 [Review criteria for the evaluator](REVIEW.md)
+
+## Project lifecycle
+
+Use [the lifecycle checks](checks/REVIEW.md) to prepare separate disposable
+folders. Keep the rubric outside each assistant session. The automated
+suite checks the shipped files and coverage of the cases. Responses to
+natural language still need independent evaluation.
