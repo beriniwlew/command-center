@@ -1,0 +1,9 @@
+/cards/
+/STATUS.md
+/PREFERENCES.md
+/blank/cards/*
+!/blank/cards/.keep
+__pycache__/
+*.zip
+*.sha256
+.env*
